@@ -1,3 +1,4 @@
 mailer_code.py
-.22Library/ex6.py
+*22Library/ex6.py
 *.csv
+.venv/*
